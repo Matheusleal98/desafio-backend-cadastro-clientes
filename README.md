@@ -4,7 +4,7 @@ Este projeto consiste em um sistema de gerenciamento e cadastro de clientes com 
 
 ## 🛠️ Tecnologias Utilizadas
 - **Java 8** (Compatibilidade e robustez)
-- **Spring Boot 2.7.x** (Estrutura do microsserviço)
+- **Spring Boot 2.7.18** (Estrutura do microsserviço)
 - **Spring Security** (Autenticação Basic Auth e controle de privilégios)
 - **Spring Cloud OpenFeign** (Integração limpa com a API do ViaCEP)
 - **Hibernate / Spring Data JPA** (Persistência de dados)
@@ -22,4 +22,4 @@ Este projeto consiste em um sistema de gerenciamento e cadastro de clientes com 
 1. Certifique-se de ter o **Java 8** e o **Maven** instalados.
 2. Clone o repositório:
    ```bash
-   git clone [https://github.com/seu-usuario/nome-do-repositorio.git](https://github.com/seu-usuario/nome-do-repositorio.git)
+   git clone [https://github.com/Matheusleal98/desafio-backend-cadastro-clientes.git](https://github.com/Matheusleal98/desafio-backend-cadastro-clientes.git)
